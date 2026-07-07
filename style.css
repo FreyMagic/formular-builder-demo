@@ -383,6 +383,7 @@ body {
   overflow: hidden;
   box-shadow: var(--shadow-lg);
   transition: border-color 0.3s;
+  flex-shrink: 0;
 }
 
 .card:hover {
@@ -770,6 +771,7 @@ body {
   border: 1px solid var(--border-color);
   background-color: rgba(0, 0, 0, 0.15);
   text-align: center;
+  flex-shrink: 0;
 }
 
 .evaluation-result-box.pass {
